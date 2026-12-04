@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+    <title>CEP Viewer</title>
+</head>
+
+<body>
+    <header>
+        <h1 id="title">CEP Viewer</h1>
+    </header>
+    <main>
+        <!-- Crie o formulário de cadastro com os campos necessários, incluindo o campo de CEP -->
+        <div>
+            <form id="cadastro-form">
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" name="cep" maxlength="8" placeholder="00000000">
+                <br>
+                <label for="logradouro">Logradouro:</label>
+                <input type="text" id="logradouro" name="logradouro">
+                <br>
+                <label for="complemento">Complemento (Opcional):</label>
+                <input type="text" id="complemento" name="complemento" placeholder="Opcional">
+                <br>
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" name="bairro">
+                <br>
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade">
+                <br>
+                <label for="uf">UF:</label>
+                <input type="text" id="uf" name="uf" maxlength="2">
+                <br>
+                <button type="button" id="cadastrar-btn">Visualizar em tela</button>
+            </form>
+        </div>
+        <!-- Mostra informacoes na tela -->
+        <div id="info-view">
+            <h2>Informações do CEP</h2>
+            <p>Abaixo estão as informações do CEP digitado:</p>
+            <p><strong>Logradouro:</strong> <span id="info-logradouro"></span></p>
+            <p><strong>Complemento:</strong> <span id="info-complemento"></span></p>
+            <p><strong>Bairro:</strong> <span id="info-bairro"></span></p>
+            <p><strong>Cidade:</strong> <span id="info-cidade"></span></p>
+            <p><strong>UF:</strong> <span id="info-uf"></span></p>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2026 CEP Viewer. Todos os direitos reservados.</p>
+        <p>Desenvolvido por: DavKiin</p>
+    </footer>
+</body>
+
+</html>

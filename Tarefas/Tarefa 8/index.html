@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+    <title>Criar minha conta | Account Creator</title>
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Página inicial">
+                <span class="brand-mark" aria-hidden="true">AC</span>
+                <span>Account Creator</span>
+            </a>
+            <span class="header-note">Cadastro simples e seguro</span>
+        </header>
+
+        <main class="main-content">
+            <section class="signup-card" aria-labelledby="page-title">
+                <div class="card-intro">
+                    <span class="eyebrow">Comece agora</span>
+                    <h1 id="page-title">Crie sua conta</h1>
+                    <p>Preencha seus dados para começar a usar a plataforma.</p>
+                </div>
+
+                <form id="accountForm">
+                    <div class="field-group">
+                        <label for="username">Nome de usuário</label>
+                        <input type="text" id="username" name="username" autocomplete="username"
+                            placeholder="Como podemos chamar você?" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email"
+                            placeholder="seuemail@exemplo.com" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="password">Senha</label>
+                        <input type="password" id="password" name="password" autocomplete="new-password"
+                            placeholder="Crie uma senha segura" minlength="6" required>
+                        <span class="field-hint">Use pelo menos 6 caracteres.</span>
+                    </div>
+
+                    <button type="submit">Criar minha conta <span aria-hidden="true">→</span></button>
+                </form>
+
+                <p class="privacy-note"><span aria-hidden="true">⌁</span> Seus dados são tratados com segurança.</p>
+            </section>
+
+            <section class="account-card" aria-labelledby="account-title">
+                <div class="card-intro">
+                    <span class="eyebrow">Contas cadastradas</span>
+                    <h2 id="account-title">Usuários disponíveis</h2>
+                    <p>Veja todos os usuários registrados na API.</p>
+                </div>
+
+                <div class="account-info" id="accountInfo" aria-live="polite">
+                    <div class="account-list-header">
+                        <span class="list-count" id="userCount">Carregando...</span>
+                        <button id="show-users" type="button">Atualizar lista <span aria-hidden="true">↻</span></button>
+                    </div>
+                    <div class="user-list" id="userList">
+                        <p class="empty-state">Clique em “Atualizar lista” para carregar os usuários.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Account Creator. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
